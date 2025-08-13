@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C919纪录片视频播放</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .video-title {
+            text-align: center;
+            color: #D22128;
+            margin-bottom: 20px;
+        }
+        video {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+        }
+        .fallback-links {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        .fallback-links h3 {
+            color: #D22128;
+            margin-top: 0;
+        }
+        .fallback-links a {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background: #D22128;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .fallback-links a:hover {
+            background: #E64340;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+        <h1 class="video-title">C919大型客机纪录片</h1>
+        
+        <!-- 主要视频播放器 -->
+        <video controls preload="metadata">
+            <source src="https://github.com/yh1816/c919-party-learning/raw/main/local-video-1.mp4" type="video/mp4">
+            <source src="./local-video-1.mp4" type="video/mp4">
+            您的浏览器不支持HTML5视频播放，请更新浏览器
+        </video>
+        
+        <!-- 备用链接 -->
+        <div class="fallback-links">
+            <h3>如果视频无法播放，请尝试以下链接：</h3>
+            <a href="https://github.com/yh1816/c919-party-learning/raw/main/local-video-1.mp4" target="_blank">
+                在GitHub上直接观看视频
+            </a>
+            <a href="./local-video-1.mp4" target="_blank">
+                下载视频文件
+            </a>
+            <a href="https://yh1816.github.io/c919-party-learning/" target="_blank">
+                返回主页面
+            </a>
+        </div>
+    </div>
+</body>
+</html> 
